@@ -1,0 +1,45 @@
+# Entorno virtual
+venv/
+env/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+
+# Reportes de tests
+report.html
+/report.html
+reports/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+.DS_Store
+
+# Dependencias locales
+.env
+*.egg-info/
+dist/
+build/
+
+# Node.js / npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm/
